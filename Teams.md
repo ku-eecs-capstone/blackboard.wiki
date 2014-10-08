@@ -59,8 +59,12 @@ Smart Playlist
 
 ## Other Projects
 
- * Flight Simulation (Angie Wright)
-Tim Clark, 
+ * Flight Simulation 
+
+Recode a flight controller, and compare a Haskell vs MATLAB version.
+
+ * Angie Wright, Tim Clark
+
 ## Other Students
 
 * Kevin Bajaj
@@ -70,5 +74,4 @@ Tim Clark,
 * Colby Soden
 * Tom Ford
 * Greg Ervin
-
 * Grant, Steuart
