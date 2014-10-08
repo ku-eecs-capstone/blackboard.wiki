@@ -1,38 +1,47 @@
 #### Spaceboats
 
-Bus API
+Bus API to bus buses.
 
 * Nick Gilliland, Alex Gustafson, Zane Ralston, Ian Weller, Monica Shafii 
 
 #### Speech 
 
+ * Input in real time, vs flat file
+ * BCI - reading jaw, and decoding
+
 Working with a KU Lab
 
-* Alec White, Josh Collins, Shannon Beiges
+* Alec White, Josh Collins, Shannon Bisges, Jamie Robinson
 
 #### Intent-R
 
+Use machine learning to add AI, learning intents inside a game, Zero-AD, RTS.
+
  * David Menager, Preston Robertson, Katherine Wu, Christian Warner, Daniel Collins, Kaleb Goering
 
-#### KU Career Centre App
+#### KU Career Center App
+
+App for Career Center
 
  * Eric Groves, Jiaxiang Li, Gordon Busin, Niko Colom - 
 
 #### Local Hop
 
+Create event, invite friends, interact socially.
+
 Social Media Connection App
 
  * Kendal Harland, Adam Smith, Zach Flies, Ryan Scott, Michell Perz 
 
-#### ???
+#### All duran duran
 
-Interactive Coding Tutorials on Tablet
+Interactive Coding system on Tablet, including threading support. target age 6 ~ 10.
 
- * Aaron Cowdrey, Zach Motsinger, Tim Clark, Phillip Read - 
+ * Aaron Cowdrey, Zach Motsinger, Phillip Read
 
 #### Sam
 
-Recipe Database/App 
+Recipe Database/App, including innovatory support
 
  * Sean Stout, Travis Johnston, Adam Drake
 
@@ -42,16 +51,16 @@ Oculus Rift - Flight Simulation
 
  * Bryan Burkett (with Ian Tait & Justin from CoE)
 
-#### ???
+#### Team SEGFAULT
 
-???
+Smart Playlist 
 
  * Greg Pregulman, Eric Wenski, Hayden Carothers, Drew Wallace
 
 ## Other Projects
 
  * Flight Simulation (Angie Wright)
-
+Tim Clark, 
 ## Other Students
 
 * Kevin Bajaj
@@ -61,5 +70,5 @@ Oculus Rift - Flight Simulation
 * Colby Soden
 * Tom Ford
 * Greg Ervin
-* Jamie Robinson
+
 * Grant, Steuart
