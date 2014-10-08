@@ -36,20 +36,23 @@ Recipe Database/App
 
  * Sean Stout, Travis Johnston, Adam Drake
 
-## CoE 
+## CoE / Oculus Rift
 
 Oculus Rift - Flight Simulation 
 
  * Bryan Burkett (with Ian Tait & Justin from CoE)
 
-Team 7: Angie Wright - Flight Simulation
+## ???
 
+???
 
-## 
+ * Greg Pregulman, Eric Wenski, Hayden Carothers, Drew Wallace
 
- * Team 2: Greg Pregulman, Eric Wenski, Hayden Carothers, Drew Wallace - 
+# Other Projects
 
-Others:
+ * Flight Simulation (Angie Wright)
+
+# Other Students
 
 * Kevin Bajaj
 * Sean Hannah
