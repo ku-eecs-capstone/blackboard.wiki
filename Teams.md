@@ -4,15 +4,46 @@ Bus API
 
 * Nick Gilliland, Alex Gustafson, Zane Ralston, Ian Weller, Monica Shafii 
 
-# Speech
-Team 3: Alec White, Josh Collins, Shannon Beiges - Speech (KU Lab)
-Team 4: David Menager, Preston Robertson, Katherine Wu, Christian Warner, Daniel Collins, Kaleb Goering- Intent-R
-Team 5: Eric Groves, Jiaxiang Li, Gordon Busin, Niko Colom - KU Career Centre App
-Team 6: Kendal Harland, Adam Smith, Zach Flies, Ryan Scott, Michell Perz - Local Hop
+## Speech 
+
+Working with a KU Lab
+
+* Alec White, Josh Collins, Shannon Beiges
+
+## Intent-R
+
+ * David Menager, Preston Robertson, Katherine Wu, Christian Warner, Daniel Collins, Kaleb Goering
+
+## KU Career Centre App
+
+ * Eric Groves, Jiaxiang Li, Gordon Busin, Niko Colom - 
+
+## Local Hop
+
+Social Media Connection App
+
+ * Kendal Harland, Adam Smith, Zach Flies, Ryan Scott, Michell Perz 
+
+## ???
+
+Interactive Coding Tutorials on Tablet
+
+ * Aaron Cowdrey, Zach Motsinger, Tim Clark, Phillip Read - 
+
+## Sam
+
+Recipe Database/App 
+
+ * Sean Stout, Travis Johnston, Adam Drake
+
+## CoE 
+
+Oculus Rift - Flight Simulation 
+
+ * Bryan Burkett (with Ian Tait & Justin from CoE)
+
 Team 7: Angie Wright - Flight Simulation
-Team 7: Aaron Cowdrey, Zach Motsinger, Tim Clark, Phillip Read - Interactive Coding Tutorials on Tablet
-Team 8: Sean Stout, Travis Johnston, Adam Drake - (Sam) Recipe Database/App 
-Team 9: Bryan Burkett - (Ian Tait & Justin from COE) - Oculus Rift - Flight Simulation 
+
 
 ## 
 
