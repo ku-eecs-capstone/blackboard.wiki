@@ -49,5 +49,13 @@ Team 7: Angie Wright - Flight Simulation
 
  * Team 2: Greg Pregulman, Eric Wenski, Hayden Carothers, Drew Wallace - 
 
-Capstone Teams
+Others:
 
+* Kevin Bajaj
+* Sean Hannah
+* Derrick Harms
+* Chris Hogan
+* Colby Soden
+* Tom Ford
+* Greg Ervin
+* Jamie Robinson
