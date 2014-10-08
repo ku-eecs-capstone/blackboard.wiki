@@ -71,7 +71,8 @@ Recode a flight controller, and compare a Haskell vs MATLAB version.
 * Sean Hannah
 * Derrick Harms
 * Chris Hogan
-* Colby Soden
+* Colby Soden - DBs
 * Tom Ford
 * Greg Ervin
-* Grant, Steuart
+* Grant Steuart - ObjectiveC for experience, strong on php, web backend.
+
