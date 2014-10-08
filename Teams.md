@@ -31,7 +31,7 @@ Create event, invite friends, interact socially.
 
 Social Media Connection App
 
- * Kendal Harland, Adam Smith, Zach Flies, Ryan Scott, Michell Perz 
+ * Kendal Harland, Adam Smith, Zach Flies, Ryan Scott, Michelle Perz 
 
 #### All duran duran
 
