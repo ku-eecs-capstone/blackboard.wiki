@@ -8,10 +8,10 @@ Bus API to bus buses.
 
  * Input in real time, vs flat file
  * BCI - reading jaw, and decoding
+ * Working with an exisiting KU Lab
 
-Working with a KU Lab
 
-* Alec White, Josh Collins, Shannon Bisges, Jamie Robinson
+ * Alec White, Josh Collins, Shannon Bisges, Jamie Robinson, Colby Soden
 
 #### Intent-R
 
@@ -71,7 +71,7 @@ Recode a flight controller, and compare a Haskell vs MATLAB version.
 * Sean Hannah
 * Derrick Harms
 * Chris Hogan
-* Colby Soden - DBs
+
 * Tom Ford
 * Greg Ervin
 * Grant Steuart - ObjectiveC for experience, 3D, strong on php, web backend.
