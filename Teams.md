@@ -1,10 +1,10 @@
-#### Spaceboats
+#### Spaceboats (5)
 
 Bus API to bus buses.
 
 * Nick Gilliland, Alex Gustafson, Zane Ralston, Ian Weller, Monica Shafii 
 
-#### Speech 
+#### Speech (5)
 
  * Input in real time, vs flat file
  * BCI - reading jaw, and decoding
@@ -13,19 +13,19 @@ Bus API to bus buses.
 
  * Alec White, Josh Collins, Shannon Bisges, Jamie Robinson, Colby Soden
 
-#### Intent-R
+#### Intent-R (6)
 
 Use machine learning to add AI, learning intents inside a game, Zero-AD, RTS.
 
  * David Menager, Preston Robertson, Katherine Wu, Christian Warner, Daniel Collins, Kaleb Goering
 
-#### KU Career Center App
+#### KU Career Center App (4)
 
 App for Career Center
 
  * Eric Groves, Jiaxiang Li, Gordon Busin, Niko Colom - 
 
-#### Local Hop
+#### Local Hop (5)
 
 Create event, invite friends, interact socially.
 
@@ -33,37 +33,37 @@ Social Media Connection App
 
  * Kendal Harland, Adam Smith, Zach Flies, Ryan Scott, Michelle Perz 
 
-#### All duran duran
+#### All duran duran (3)
 
 Interactive Coding system on Tablet, including threading support. target age 6 ~ 10.
 
  * Aaron Cowdrey, Zach Motsinger, Phillip Read
 
-#### Sam
+#### Sam (3)
 
 Recipe Database/App, including innovatory support
 
  * Sean Stout, Travis Johnston, Adam Drake
 
-#### CoE / Oculus Rift
+#### CoE / Oculus Rift (1 + 2)
 
 Oculus Rift - Flight Simulation 
 
  * Bryan Burkett (with Ian Tait & Justin from CoE)
 
-#### Team SEGFAULT
+#### Team SEGFAULT (4)
 
 Smart Playlist 
 
  * Greg Pregulman, Eric Wenski, Hayden Carothers, Drew Wallace
 
-## Other Projects
-
- * Flight Simulation 
+#### Flight Simulation (2)
 
 Recode a flight controller, and compare a Haskell vs MATLAB version.
 
  * Angie Wright, Tim Clark
+
+## Other Projects
 
 ## Other Students
 
@@ -71,7 +71,6 @@ Recode a flight controller, and compare a Haskell vs MATLAB version.
 * Sean Hannah
 * Derrick Harms
 * Chris Hogan
-
 * Tom Ford
 * Greg Ervin
 * Grant Steuart - ObjectiveC for experience, 3D, strong on php, web backend.
