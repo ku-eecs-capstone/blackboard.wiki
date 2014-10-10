@@ -4,7 +4,7 @@ Bus API to bus buses.
 
 * Nick Gilliland, Alex Gustafson, Zane Ralston, Ian Weller, Monica Shafii 
 
-#### Speech (5)
+#### Speech (6)
 
  * Input in real time, vs flat file
  * BCI - reading jaw, and decoding
