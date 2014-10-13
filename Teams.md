@@ -62,14 +62,21 @@ Recode a flight controller, and compare a Haskell vs MATLAB version.
 
  * Angie Wright, Tim Clark
 
+#### Hack and Hack
+
+The basic idea is a computer science based adventure role playing game. 
+It would have 2d graphics with simplistic artwork.  We would create our
+own very simple and easy to learn language.  The goal of the game would
+be to use this programming language as well as general programming concepts
+to accomplish tasks in the game.  As you progress in the game you would
+unlock more "advanced" features of the language.
+
+*  Christopher Hogan, Kevin Bajaj, Sean Hannah
+
 ## Other Projects
 
 ## Other Students
 
-* Kevin Bajaj
-* Sean Hannah
-* 
-* Chris Hogan
 * Tom Ford
 * Greg Ervin
 * Grant Steuart - ObjectiveC for experience, 3D, strong on php, web backend.
