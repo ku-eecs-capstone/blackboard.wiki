@@ -71,13 +71,6 @@ be to use this programming language as well as general programming concepts
 to accomplish tasks in the game.  As you progress in the game you would
 unlock more "advanced" features of the language.
 
-*  Christopher Hogan, Kevin Bajaj, Sean Hannah
+* Christopher Hogan, Kevin Bajaj, Sean Hannah, Tom Ford, Greg Ervin, Grant Steuart 
 
-## Other Projects
-
-## Other Students
-
-* Tom Ford
-* Greg Ervin
-* Grant Steuart - ObjectiveC for experience, 3D, strong on php, web backend.
 
