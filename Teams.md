@@ -1,3 +1,8 @@
+#### Project IRMA (3)
+An online repository for cooking recipes that allows the user to create, maintain, and update their own personalized virtual cookbook with an integrated ingredient inventory system.
+
+* Travis Johnston, Sean Stout, Adam Drake
+
 #### Spaceboats (5)
 
 Bus API to bus buses.
