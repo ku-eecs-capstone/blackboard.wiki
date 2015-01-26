@@ -6,6 +6,13 @@ Codename:Slate is a game designed for children that teaches programming concepts
 * Zach Motsinger
 * Philip Read
 
+## Initial Mock-Ups 
+![](https://github.com/PhilipRead/Codename-Slate/blob/1693897caa6268488690b64f03332d8e1295997c/CodeOutput.jpg)
+
+![](https://github.com/PhilipRead/Codename-Slate/blob/1693897caa6268488690b64f03332d8e1295997c/Mockup.png)
+
+![](https://github.com/PhilipRead/Codename-Slate/blob/1693897caa6268488690b64f03332d8e1295997c/Overview.jpg)
+
 ## Completed Tasks
 * Backed Shell Completed
 * Capital Letters and Numbers
