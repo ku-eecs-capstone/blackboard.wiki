@@ -7,6 +7,7 @@
 
 ## Midterm Plans
 
+Demo of IRMA Web Application and IRMA Mobile App, either live or via video.
 
 
 ## Links 
