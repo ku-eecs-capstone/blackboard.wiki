@@ -8,6 +8,10 @@
 ## Midterm Plans
 
 
+
 ## Links 
 
+* Web Application - http://54.69.205.117/
+* Web Application Repo - https://github.com/GLT013/RecipeWebsite
+* Mobile Application Repo - https://github.com/atomdrake/IRMA_Mobile
 
