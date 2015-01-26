@@ -1,7 +1,7 @@
 (( summary ))
 
 |  |  | 
-|--|--|
+|---|---|
 | Meet | Wednesdays |
 | Team | .... |
 
