@@ -7,11 +7,11 @@ integrity with existing autonomous flight system.
 |  |  | 
 |---|---|
 | Meet | Wednesdays |
-| Team | Angela, Tim |
+| Team | Angela Wright, Tim Clark |
 
 ## Midterm Plans
 
-???
+Demo System Identification and Artificial Neural Network working with simulated data.
 
 ## Links 
 
