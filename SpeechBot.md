@@ -10,3 +10,10 @@ Colby Soden: ColbySoden
 Jamie Robinson: 
 
 Alec White: acwhite211
+
+### Description
+
+### Midterm Goal
+## Synthesizer
+## EMG
+
