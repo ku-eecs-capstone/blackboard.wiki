@@ -110,13 +110,12 @@ Most speech recognition software or communication relies on interpreting a wavef
 
 The connection to EMGs is a leading step to Brain-to-Machine Interface. Once sensing technology becomes more sensitive and brain wave sensors can be easily utilized without an invasive procedure required to physically place sensors within a person’s skull, the work done with EMG signals can be incorporated as a stepping-stone into BMI. Programs created with signal input would be able to adapt to the newer technologies easily allowing quicker production to begin in Brain-to-Machine Interface.
 
-
 # Lab Time
 Wednesday 1pm - 3pm
 
-# Midterm Goal
+# Spring Semester Midterm Goal
 ## Synthesizer
 ## EMG
 
 # Links
-##[KU Github](https://git.eecs.ku.edu/d050h296/speechbot)
+###[KU Github](https://git.eecs.ku.edu/d050h296/speechbot)
