@@ -8,7 +8,7 @@ Work as an intern in multiple areas:
 * Embedded software
 * ios applications
 * Experienced in Git protocols
-Relevant Languages: C, C++, Haskell, Scheme, Ruby
+* Relevant Languages: C, C++, Haskell, Scheme, Ruby
 
 ### Interest in Project:
 * Dynamic optimization to speed up processing
