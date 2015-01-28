@@ -2,17 +2,17 @@
 
 ![](https://nibcorrigan.files.wordpress.com/2011/01/wall-e.jpg)
 
-Shannon Bisges: sebisges
+[Shannon Bisges](https://github.com/sebisges)
 
-Josh Collins: joshcollins1008
+[Josh Collins](https://github.com/joshcollins1008)
 
-Derrick Harms: 
+[Derrick Harms](https://github.com/dharms)
 
-Colby Soden: ColbySoden
+[Colby Soden](https://github.com/ColbySoden)
 
-Jamie Robinson: 
+[Jamie Robinson](https://github.com/fjrobinson)
 
-Alec White: acwhite211
+[Alec White](https://github.com/acwhite211)
 
 ## Description
 
@@ -23,3 +23,5 @@ Wednesday 1pm - 3pm
 ### Synthesizer
 ### EMG
 
+## Links
+[KU Github](https://git.eecs.ku.edu/d050h296/speechbot)
