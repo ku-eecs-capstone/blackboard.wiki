@@ -14,6 +14,9 @@ Localhop aims to address planning problems typically associated with group text 
  * Alpha-level release
  * Signup, event creation,  not user interaction yet
 
+## Mockup
+![lollaltext](https://raw.githubusercontent.com/localhop/localhop/master/misc/mockups_splice.png)
+
 ## Links
 * [Our GitHub repo](https://github.com/localhop/localhop)
 * [Our blog](https://localhop.github.io)
