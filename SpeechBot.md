@@ -1,4 +1,4 @@
-### SpeechBot
+## SpeechBot
 Shannon Bisges: sebisges
 
 Josh Collins: joshcollins1008
@@ -11,9 +11,9 @@ Jamie Robinson:
 
 Alec White: acwhite211
 
-### Description
+## Description
 
-### Midterm Goal
-## Synthesizer
-## EMG
+## Midterm Goal
+### Synthesizer
+### EMG
 
