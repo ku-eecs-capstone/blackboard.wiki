@@ -1,6 +1,4 @@
-# SpeechBot
-
-![Mascot](https://nibcorrigan.files.wordpress.com/2011/01/wall-e.jpg)
+# SpeechBot Members
 
 ## [Shannon Bisges](https://github.com/sebisges)
 ### Experience:
@@ -119,3 +117,7 @@ Wednesday 1pm - 3pm
 
 # Links
 ###[KU Github](https://git.eecs.ku.edu/d050h296/speechbot)
+
+#Mascot
+
+![From the Disney Pixar Movie Wall-e](https://nibcorrigan.files.wordpress.com/2011/01/wall-e.jpg)
