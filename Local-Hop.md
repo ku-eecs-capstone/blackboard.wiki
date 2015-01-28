@@ -10,6 +10,10 @@ Localhop aims to address planning problems typically associated with group text 
 * [Kendal Harland](https://github.com/kharland)
 * [Zach Flies](https://github.com/zflies)
 
+## Meeting times
+* Wednesdays, 12/1 p.m.
+* Sundays, 10 a.m.
+
 ## Midterm Plans
  * Alpha-level release
  * Signup, event creation,  not user interaction yet
