@@ -2,7 +2,7 @@ Improving Flight Systems with FRP
 
 Behavior-based functional reactive
 implementation to compare efficiency and
-integrity with existing autonomous flight system.
+integrity with existing autonomous flight system.  Our implementation is base off of the system used by the KU Flight Research Center.  Our goals are to evaluate if a functionally reactive approach might improve the integrity of data propagation and increase operational running speeds.
 
 |  |  | 
 |---|---|
