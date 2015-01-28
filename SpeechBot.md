@@ -16,6 +16,9 @@ Alec White: acwhite211
 
 ## Description
 
+## Lab Time
+Wednesday 1pm - 3pm
+
 ## Midterm Goal
 ### Synthesizer
 ### EMG
