@@ -1,7 +1,7 @@
 ## Project description
-Localhop is an Android app featuring event-planning and real-time coordination that will help you gather socially with your friends, family, etc.
+Local Hop is an Android app featuring event-planning and real-time coordination that will help you gather socially with your friends, family, etc.
 
-Localhop aims to address planning problems typically associated with group text messages, Facebook events, and other means of planning events.
+Local Hop aims to address planning problems typically associated with group text messages, Facebook events, and other means of planning events.
 
 ## Who we are
 * [Michelle Perz](https://github.com/mnperz)
