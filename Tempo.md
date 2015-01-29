@@ -6,3 +6,6 @@ Tempo is an Android application that will provide users with songs customized to
 * Greg Pregulman
 * Drew Wallace
 * Eric Wenski
+
+# Midterm Goals
+To be determined (will change soon!).
