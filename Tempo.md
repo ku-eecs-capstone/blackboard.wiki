@@ -7,6 +7,10 @@ Tempo is an Android application that will provide users with songs customized to
 * Drew Wallace
 * Eric Wenski
 
+### UI Mockups
+![History](http://i.imgur.com/G9RCJcj.png?1) ![Hub](http://i.imgur.com/FpDllmm.png?1)  ![Now Playing](http://i.imgur.com/H7d8LCo.png?1) ![Playlists](http://i.imgur.com/PiiIIep.png?1) ![Settings](http://i.imgur.com/UTTlQnf.png?1) ![Initial Selection](http://i.imgur.com/3YbXs4W.png?1)
+![Songs](http://i.imgur.com/BycEcuG.png?1) ![Workout Stats](http://i.imgur.com/XSYvI63.png?1)
+
 ### Midterm Goals
 To be determined (will change soon!).
 
