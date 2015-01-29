@@ -9,3 +9,7 @@ Tempo is an Android application that will provide users with songs customized to
 
 # Midterm Goals
 To be determined (will change soon!).
+
+### Meeting Times
+During Lab on Monday: 1:00pm - 2:50pm
+Wednesdays @~7:00pm
