@@ -18,6 +18,7 @@ Tempo is an Android application that will provide users with songs customized to
     - Features from Echo Nest API - various song data
     - User Generated Features - Steps per minute.
 * Stream song from the Google Play library to the application.
+
 NOTE: These are subject to change pending whether or not we can make these ideas work.
 
 ### Meeting Times
