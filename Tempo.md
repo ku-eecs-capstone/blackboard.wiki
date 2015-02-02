@@ -13,7 +13,8 @@ Tempo is an Android application that will provide users with songs customized to
 ![Settings](http://i.imgur.com/UTTlQnf.png?1) ![Initial Selection](http://i.imgur.com/3YbXs4W.png?1) ![Songs](http://i.imgur.com/BycEcuG.png?1) ![Workout Stats](http://i.imgur.com/XSYvI63.png?1)
 
 ### Midterm Goals
-To be determined (will change soon!).
+* Library populated and working with K means clustering.
+* Capable of streaming songs to the application.
 
 ### Meeting Times
 During Lab on Monday: 1:00pm - 2:50pm
