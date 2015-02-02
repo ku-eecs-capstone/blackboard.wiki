@@ -8,8 +8,6 @@ The basic idea is a computer science based adventure role playing game. It would
 
 ## Midterm Plans
 
-Playable Demo With the Following Features
-
 A playable, first level with a basic map and tutorial-like challenges.  The demo will include the basic elements of our game:  working scripting of game entities, map exploration, and environment interaction.  We will host the demo so it will be playable by everyone.
 
 
