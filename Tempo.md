@@ -15,7 +15,7 @@ Tempo is an Android application that will provide users with songs customized to
 ### Midterm Goals
 * Connect to Google Play library and create clusters using K means clustering. Be able to see the clusters.
 * K means clustering features:
-    - Features from Echo Nest API - various song data
+    - Features from Echo Nest API - various song data.
     - User Generated Features - Steps per minute.
 * Stream song from the Google Play library to the application.
 
