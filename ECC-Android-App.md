@@ -1,6 +1,7 @@
 An Android application to help students connect with potential employers and to streamline the Engineering Career Fair.
-| | |
-| ** | ** |
+
+| ** | ** | 
+------------- | -------------
 | Meet | Mondays during Lab |
 | Team | Eric Groves, Niko Colom, Jiaxiang Li, Gordon Busing |
 
