@@ -16,10 +16,12 @@ Local Hop aims to address planning problems typically associated with group text
 
 ## Midterm Plans
  * Alpha-level release
- * Signup, event creation,  not user interaction yet
+  * User signup: a user should be able to create an account for use with Local Hop
+  * Event creation: a user should be able to create a new event and view it. They should also be able to view events they are a part of.
+  * Database complete
 
 ## Mockup
-![lollaltext](https://raw.githubusercontent.com/localhop/localhop/master/misc/mockups_splice.png)
+![lollalttext](https://raw.githubusercontent.com/localhop/localhop/master/misc/mockups_splice.png)
 
 ## Links
 * [Our GitHub repo](https://github.com/localhop/localhop)
