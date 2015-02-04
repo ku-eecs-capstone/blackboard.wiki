@@ -1,16 +1,16 @@
 # SpeechBot Members
 
-## [Shannon Bisges](https://github.com/sebisges)
+### [Shannon Bisges](https://github.com/sebisges)
 
-## [Josh Collins](https://github.com/joshcollins1008)
+### [Josh Collins](https://github.com/joshcollins1008)
 
-## [Derrick Harms](https://github.com/dharms)
+### [Derrick Harms](https://github.com/dharms)
 
-##[Jamie Robinson](https://github.com/fjrobinson)
+### [Jamie Robinson](https://github.com/fjrobinson)
 
-## [Colby Soden](https://github.com/ColbySoden)
+### [Colby Soden](https://github.com/ColbySoden)
 
-##[Alec White](https://github.com/acwhite211)
+### [Alec White](https://github.com/acwhite211)
 
 # Summary
 The overall goal of this project is to generate speech vowel sounds based off of EMG input from vocal tract muscle movements. The project is separated into two parts for development purposes: the speech synthesizer and EMG Decoder.
