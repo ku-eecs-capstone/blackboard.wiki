@@ -7,7 +7,7 @@ HELLO WE ARE SPACEBOATS BEEP BOOP
 
 ## Midterm Plans
 
-* Have the busbus Python and web APIs stabilized
+* Have the busbus Python and web APIs mostly stabilized
 * At least 10 transit agencies available in core
 * Initial version of Android application
 * Initial version of web application
