@@ -113,7 +113,16 @@ Wednesday 1pm - 3pm
 
 # Spring Semester Midterm Goal
 ## Synthesizer
+* Working GUI
+* Optimized Raspberry Pi (get it working or rule that it's not feasible)
+* Dynamic Optimizations - Ready to run from EMG to Synthesizer Dynamically and Quickly - Create a Python Wrapper for the C++ to catch the EMG signals and run from the generated .ART file from the EMG team
+
 ## EMG
+* Get usable data in order to complete the Machine Learning Algorithm
+* Create Machine Learning Algorithm
+* EMG Sensors not feasible (too expensive)
+* Ready to connect the Machine Learning Algorithm to the Synthesizer side
+* Create a playable .ART file from the EMG signals to send to the Synthesizer - send signals from face to play sound
 
 # Links
 ###[KU Github](https://git.eecs.ku.edu/d050h296/speechbot)
