@@ -7,7 +7,14 @@
 
 ## Midterm Plans
 
-Demo of IRMA Web Application and IRMA Mobile App, either live or via video.
+Demonstration of IRMA Web Application and IRMA Mobile App, either live or via video. The demo will include all the major portions of the completed work on both the web and mobile applications possibly including but not limited to:
+Logging into the application - Both
+Imputing a new recipe - Web Application
+Imputing a new ingredient - Mobile Application
+Displaying a current recipe - Both
+Search functionality for both recipes and ingredients - Both
+
+Of course, the length and detail of the demonstration will largely depend upon how much work is completed prior to the midterm deadline.
 
 
 ## Links 
