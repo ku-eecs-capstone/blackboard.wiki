@@ -1,6 +1,6 @@
 # Project Description
 
-INTENT_R is an AI that will predict player's actions in a game. The game we have chosen to test it on is a  free, open-source real time strategy game call 0 A.D. We are going to use two different machine learning approaches. The first involves k-means data clustering followed by SVM classification. The second involves reinforcement followed by reverse reinforcement learning.
+INTENT-R is an AI that will predict player's actions in a game. The game we have chosen to test it on is a  free, open-source real time strategy game call 0 A.D. We are going to use two different machine learning approaches. The first involves k-means data clustering followed by SVM classification. The second involves reinforcement learning followed by reverse reinforcement learning.
 
 # Team Members
 
