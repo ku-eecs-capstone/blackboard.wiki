@@ -12,7 +12,9 @@
 [Alec White](https://github.com/acwhite211)
 
 # Summary
-The overall goal of this project is to generate speech vowel sounds based off of EMG input from vocal tract muscle movements. The project is separated into two parts for development purposes: the speech synthesizer and EMG Decoder.
+The overall goal of this project is to generate speech vowel sounds based off of EMG input from vocal tract muscle movements. The project is separated into two parts for development purposes: the speech synthesizer and EMG Decoder. 
+
+An extensive description is located on our team wiki, the link is located below.
 
 # Lab Time
 Wednesday 1pm - 3pm
