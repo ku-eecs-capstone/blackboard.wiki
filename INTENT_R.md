@@ -1,1 +1,20 @@
-Summary
+# Project Description
+
+INTENT_R is an AI that will predict player's actions in a game. The game we have chosen to test it on is a  free, open-source real time strategy game call 0 A.D. We are going to use two different machine learning approaches. The first involves k-means data clustering followed by SVM classification. The second involves reinforcement followed by reverse reinforcement learning.
+
+# Team Members
+
+* David Menager
+* Daniel Collins
+* Kaleb Goering 
+* Preston Robertson
+* Christian Warner
+* Katherine Wu
+
+# Meeting Times
+
+Wednesdays 1300-1500 (in lab)
+
+# Link
+
+Source Repo: https://github.com/dmenager/0ad
