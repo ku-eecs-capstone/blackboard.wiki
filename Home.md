@@ -11,3 +11,4 @@
 * INTENT-R  
 * Project IRMA  
 * Speechbot  
+* LocalHop
