@@ -1,6 +1,9 @@
 ### Summary
 Tempo is an Android application that will provide users with songs customized to fit their workout.  Tempo takes the best of exercise and music applications, combining them in a simple and easy-to-use fashion while additionally crafting the song selection to enrich the user’s run.
 
+### Urgent Items
+ * [ ] Order (new) Android dev with step counter.
+
 ### Project Members
 * Hayden Carothers
 * Greg Pregulman
@@ -16,7 +19,7 @@ Tempo is an Android application that will provide users with songs customized to
 * Connect to Google Play library and create clusters using K means clustering. Be able to see the clusters.
 * K means clustering features:
     - Features from Echo Nest API - various song data.
-    - User Generated Features - Steps per minute.
+    - User Generated Features - Steps per minute - show working in app.
 * Stream song from the Google Play library to the application.
 
 NOTE: These are subject to change pending whether or not we can make these ideas work.
