@@ -13,7 +13,7 @@ INTENT-R is an AI that will predict player's actions in a game. The game we have
 
 # Midterm Goals
 
-* We plan to be done with our Machine Learning Approach to the problem. Our code on the game side (the client) will send state data to the server which is hosted on an Amazon Web Service. The server will cluster the state data and apply labels to each cluster. We will shift these labels some n time steps backwards. We use the states and those associated labels to train the classifier. When the classifier will then attempt to predict future states by classifying new data.
+We plan to be done with our Machine Learning Approach to the problem. Our code on the game side (the client) will send state data to the server which is hosted on an Amazon Web Service. The server will cluster the state data and apply labels to each cluster. We will shift these labels some n time steps backwards. We use the states and those associated labels to train the classifier. When the classifier will then attempt to predict future states by classifying new data.
 
 # Meeting Times
 
