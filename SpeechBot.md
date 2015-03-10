@@ -30,11 +30,9 @@ Wednesday 1pm - 3pm
 * Decoder: The signals from sensors produce noise, working to filter out the frequencies from specific muscles.
 
 * Once Decoder is producing specific frequencies.
-1. Create a bandwidth filter
-2. Run Hilbert Transformation to find the quadratic mean variable on signals
-3. Run a low pass filter and discard noise above an upper bound frequency
-
-
+1. 1. Create a bandwidth filter
+1. 2. Run Hilbert Transformation to find the quadratic mean variable on signals
+1. 3. Run a low pass filter and discard noise above an upper bound frequency
 
 # Spring Semester Midterm Goal
 ## Synthesizer
