@@ -19,6 +19,23 @@ An extensive description is located on our team wiki, the link is located below.
 # Lab Time
 Wednesday 1pm - 3pm
 
+# Spring Semester Midterm Update
+## Synthesizer
+* GUI: In the process of determining the most useful UI for research. Using Haskell blank canvas library to display vocal and nasal tract areas per 5ms.
+* PI: Compiling and running current Synthesizer code.
+* Dynamic Optimizations: Currently running synthesizer from articulation data to sound in real time. Set up for Python wrapper, waiting on EMG Machine Learning and Decoder.
+## EMG
+* Obtained usable data
+* Created Machine Learning Algorithm to predict sounds. Reworking to produce muscle parameters instead.
+* Decoder: The signals from sensors produce noise, working to filter out the frequencies from specific muscles.
+
+* Once Decoder is producing specific frequencies.
+1. Create a bandwidth filter
+2. Run Hilbert Transformation to find the quadratic mean variable on signals
+3. Run a low pass filter and discard noise above an upper bound frequency
+
+
+
 # Spring Semester Midterm Goal
 ## Synthesizer
 * Working GUI
