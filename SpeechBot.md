@@ -26,7 +26,7 @@ Wednesday 1pm - 3pm
 * Dynamic Optimizations: Currently running synthesizer from articulation data to sound in real time. Set up for Python wrapper, waiting on EMG Machine Learning and Decoder.
 
 ## EMG
-* Obtained usable data
+* Obtained usable data for Machine Learning.
 * Created Machine Learning Algorithm to predict sounds. Reworking to produce muscle parameters instead.
 * Decoder: The signals from sensors produce noise, working to filter out the frequencies from specific muscles.
 
