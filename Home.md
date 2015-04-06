@@ -1,14 +1,14 @@
 ## Monday Lab Groups:  
 * [L.A.M.D.A Quest](https://github.com/ku-eecs-capstone/blackboard/wiki/L.A.M.D.A-Quest) - [blog](https://github.com/HackSlash581/LAMDAQuest/blob/master/docs/582/midterm_blog.md)   
-* [ECC Android App](https://github.com/ku-eecs-capstone/blackboard/wiki/ECC-Android-App)  
+* [ECC Android App](https://github.com/ku-eecs-capstone/blackboard/wiki/ECC-Android-App) - [video](https://www.youtube.com/watch?v=d8fC3DmqNoY)  
 * [Tempo](https://github.com/ku-eecs-capstone/blackboard/wiki/Tempo)  
-* [Codename:Slate](https://github.com/ku-eecs-capstone/blackboard/wiki/Codename:-Slate)  
+* [Codename:Slate](https://github.com/ku-eecs-capstone/blackboard/wiki/Codename:-Slate) - [video](https://www.youtube.com/watch?v=8efoIZ-ly5E)  
 * [CV Copter](https://github.com/ku-eecs-capstone/blackboard/wiki/CV-Copter)  
 
 ## Wednesday Lab Groups:  
-* [busbus](https://github.com/ku-eecs-capstone/blackboard/wiki/busbus)  
+* [busbus](https://github.com/ku-eecs-capstone/blackboard/wiki/busbus) - [blog](https://spaceboats.github.io/2015/04/03/midterm-blog/)  
 * [Flight Systems](https://github.com/ku-eecs-capstone/blackboard/wiki/Flight-Systems)  
-* [INTENT-R](https://github.com/ku-eecs-capstone/blackboard/wiki/INTENT_R)  
-* [Project IRMA](https://github.com/ku-eecs-capstone/blackboard/wiki/Project-IRMA)  
-* [Speechbot](https://github.com/ku-eecs-capstone/blackboard/wiki/SpeechBot)  
-* [LocalHop](https://github.com/ku-eecs-capstone/blackboard/wiki/Local-Hop)
+* [INTENT-R](https://github.com/ku-eecs-capstone/blackboard/wiki/INTENT_R) - [blog](https://www.blogger.com/blogger.g?blogID=3156701919235911991#editor/target=post;postID=6298237586572299466;onPublishedMenu=allposts;onClosedMenu=allposts;postNum=0;src=postname)  
+* [Project IRMA](https://github.com/ku-eecs-capstone/blackboard/wiki/Project-IRMA) - [blog](http://ku-eecs582-irma.blogspot.com/)  
+* [Speechbot](https://github.com/ku-eecs-capstone/blackboard/wiki/SpeechBot) - [blog](https://docs.google.com/document/d/1AHPJUDplYWmb6m6ml4BlUwx6axzDqr7m4T6DLi2HDtU/edit?usp=sharing)  
+* [LocalHop](https://github.com/ku-eecs-capstone/blackboard/wiki/Local-Hop) - [blog](localhop.github.io)  
