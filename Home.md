@@ -1,5 +1,5 @@
 ## Monday Lab Groups:  
-* [L.A.M.D.A Quest](https://github.com/ku-eecs-capstone/blackboard/wiki/L.A.M.D.A-Quest)   
+* [L.A.M.D.A Quest](https://github.com/ku-eecs-capstone/blackboard/wiki/L.A.M.D.A-Quest) - [blog](https://github.com/HackSlash581/LAMDAQuest/blob/master/docs/582/midterm_blog.md)   
 * [ECC Android App](https://github.com/ku-eecs-capstone/blackboard/wiki/ECC-Android-App)  
 * [Tempo](https://github.com/ku-eecs-capstone/blackboard/wiki/Tempo)  
 * [Codename:Slate](https://github.com/ku-eecs-capstone/blackboard/wiki/Codename:-Slate)  
