@@ -8,7 +8,7 @@
 ## Wednesday Lab Groups:  
 * [busbus](https://github.com/ku-eecs-capstone/blackboard/wiki/busbus) - [midterm blog](https://spaceboats.github.io/2015/04/03/midterm-blog/)  
 * [Flight Systems](https://github.com/ku-eecs-capstone/blackboard/wiki/Flight-Systems)  
-* [INTENT-R](https://github.com/ku-eecs-capstone/blackboard/wiki/INTENT_R) - [midterm blog](https://www.blogger.com/blogger.g?blogID=3156701919235911991#editor/target=post;postID=6298237586572299466;onPublishedMenu=allposts;onClosedMenu=allposts;postNum=0;src=postname)  
+* [INTENT-R](https://github.com/ku-eecs-capstone/blackboard/wiki/INTENT_R) - [midterm blog](https://www.blogger.com/blogger.g?blogID=3156701919235911991#editor/target=post;postID=6298237586572299466;onPublishedMenu=allposts;onClosedMenu=allposts;postNum=0;src=postname) (FIX - needs new link)   
 * [Project IRMA](https://github.com/ku-eecs-capstone/blackboard/wiki/Project-IRMA) - [midterm blog](http://ku-eecs582-irma.blogspot.com/)  
 * [Speechbot](https://github.com/ku-eecs-capstone/blackboard/wiki/SpeechBot) - [midterm blog](https://docs.google.com/document/d/1AHPJUDplYWmb6m6ml4BlUwx6axzDqr7m4T6DLi2HDtU/edit?usp=sharing)  
 * [LocalHop](https://github.com/ku-eecs-capstone/blackboard/wiki/Local-Hop) - [midterm blog](http://localhop.github.io)  
