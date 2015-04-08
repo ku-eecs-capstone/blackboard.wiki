@@ -3,7 +3,7 @@
 * [ECC Android App](https://github.com/ku-eecs-capstone/blackboard/wiki/ECC-Android-App) - [midterm VIDEO](https://www.youtube.com/watch?v=d8fC3DmqNoY)  
 * [Tempo](https://github.com/ku-eecs-capstone/blackboard/wiki/Tempo) - [midterm BLOG](https://docs.google.com/document/d/1h4SxS5UlhPZiZLiiLc3Wx01edQyHKFHXbfS8jFhHD5U/edit)   
 * [Codename:Slate](https://github.com/ku-eecs-capstone/blackboard/wiki/Codename:-Slate) - [midterm VIDEO](https://www.youtube.com/watch?v=8efoIZ-ly5E)  
-* [CV Copter](https://github.com/ku-eecs-capstone/blackboard/wiki/CV-Copter)  
+* [CV Copter](https://github.com/ku-eecs-capstone/blackboard/wiki/CV-Copter) - [midterm BLOG](http://capstone.broboticsforever.com/#!/articles/55236cb0fb82c077005077d8)  
 
 ## Wednesday Lab Groups:  
 * [busbus](https://github.com/ku-eecs-capstone/blackboard/wiki/busbus) - [midterm BLOG](https://spaceboats.github.io/2015/04/03/midterm-blog/)  
