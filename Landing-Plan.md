@@ -14,15 +14,15 @@
 
 ## Deliverables 
 
-| Date     | Artifact | % of grade |
-|----------|----------|-----------:|
-| (DONE)   | Midterm Blog / Social Media    | 10% |
-| (DONE)   | Presentation to Capstone       | 10% |
-| (DONE)   | Discussion with TA & Professor | 10% |
-| Fri 17th | Ethics Homework                | 10% |
-| Wed 6th  | Final Presentation             | 20% |
-| Wed 6th  | Final Blog / Social Media      | 10% |
-|          | Group participation            | 10% |
-| Wed 6th  | Group 360 assessment           |  5% |
-|          | **Total**                      | **85%** |
+| Date     | Artifact | % of grade | Syllabus |
+|----------|----------|-----------:|----------|
+| (DONE)   | Midterm Blog / Social Media    | 10% | 2 |
+| (DONE)   | Presentation to Garmin         | 10% | 1,3 |
+| (DONE)   | Discussion with TA & Professor | 10% | 1,3 |
+| Fri 17th | Ethics Homework                | 10% | 1 |
+| Wed 6th  | Final Presentation             | 20% | 5 |
+| Wed 6th  | Final Blog / Social Media      | 10% | 4(10%) |
+|          | Group participation            | 10% | 1 |
+| Wed 6th  | Group 360 assessment           |  5% | 1,5 |
+|          | **Total**                      | **85%** | |
 
