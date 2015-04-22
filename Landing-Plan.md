@@ -24,6 +24,6 @@
 | Wed 6th  | Final Presentation             | 15% | 5(15%) |
 | Wed 6th  | Final Blog / Social Media      | 10% | 4(10%) |
 | Wed 6th  | Group 360 assessment           | 5% | 5(5%) |
-| N/A      | Professor + TAs assessment     | 15% | 10(10%),5(5%) |
+| N/A      | Professor + TAs assessment     | 15% | 1(10%),5(5%) |
 |          | **Total**                      | **100%** | |
 
