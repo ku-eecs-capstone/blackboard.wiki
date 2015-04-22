@@ -15,7 +15,7 @@
 ## Deliverables 
 
 | Date     | Artifact | % of grade |
-|----------|----------|------------|
+|----------|----------|-----------:|
 | (DONE)   | Midterm Blog / Social Media    | 10% |
 | (DONE)   | Presentation to Capstone       | 10% |
 | (DONE)   | Discussion with TA & Professor | 10% |
