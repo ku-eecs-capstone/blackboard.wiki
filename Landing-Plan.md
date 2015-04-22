@@ -12,4 +12,11 @@
 | Wed 6th | Final Class: 12 ~ 3 -- presentations |
 | Sat 16th | Graduation + Senior Design Open House (10~11) |
 
+## Deliverables 
+
+| Date   | Artifact |
+| Fri 17th | Ethics Homework |
+| Mon 4th | Draft of Presentation |
+
+
 
