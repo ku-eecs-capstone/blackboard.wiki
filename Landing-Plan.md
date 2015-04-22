@@ -20,7 +20,8 @@
 | (DONE)   | Presentation to Garmin         | 15% | 1(5%),3(10%) |
 | (DONE)   | Discussion with TA & Professor | 15% | 1(5%),3(10%) |
 | Fri 17th | Ethics Homework                | 10% | 1(10%) |
-| Wed 6th  | Final Presentation             | 20% | 5(20%) |
+| Wed 6th  | Quad Chart                     | 5% | 5(5%) |
+| Wed 6th  | Final Presentation             | 15% | 5(15%) |
 | Wed 6th  | Final Blog / Social Media      | 10% | 4(10%) |
 | Wed 6th  | Group 360 assessment           | 10% | 5(5%) |
 | N/A      | Professor + TAs assessment     | 10% | 1(5%),5(5%) |
