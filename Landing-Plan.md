@@ -15,6 +15,7 @@
 ## Deliverables 
 
 | Date   | Artifact |
+|--------|----------|
 | Fri 17th | Ethics Homework |
 | Mon 4th | Draft of Presentation |
 
