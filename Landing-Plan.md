@@ -16,12 +16,13 @@
 
 | Date     | Artifact | % of grade |
 |----------|----------|------------|
-| (DONE)   | Midterm Blog                   | 10% |
-| (DONE)   | Presentation                   | 10% |
+| (DONE)   | Midterm Blog / Social Media    | 10% |
+| (DONE)   | Presentation to Capstone       | 10% |
 | (DONE)   | Discussion with TA & Professor | 10% |
-| Fri 17th | Ethics Homework            | 10% |
-| Mon 4th  | Draft of Presentation |
-|        | Labs / Group participation     | 10% |
-|        
+| Fri 17th | Ethics Homework                | 10% |
+| Wed 6th  |
+| Wed 6th  | Final Blog / Social Media      | 10% |
+|          | Group participation            | 10% |
+| Wed 6th  | Group 360 assessment           |  5% |
 
 
