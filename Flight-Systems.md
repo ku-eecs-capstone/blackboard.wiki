@@ -17,6 +17,6 @@ This Haskell implementation is to compare efficiency and integrity with existing
 Demo System Identification working with simulated data.
 
 ## Links 
-Public Repository: https://github.com/timeeeee/FRP-flight-controller
+Public Repository: https://github.com/timeeeee/FRP-flight-controller   
 Blog: http://aircraftkalmanfilter.blogspot.com/
 
