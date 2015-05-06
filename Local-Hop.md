@@ -4,7 +4,9 @@ Local Hop is an Android app featuring event-planning and real-time coordination 
 Local Hop aims to address planning problems typically associated with group text messages, Facebook events, and other means of planning events.
 
 ## Demo
-[Click here for Androidy goodness](https://www.youtube.com/watch?v=XOJf-S408dc)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=XOJf-S408dc
+" target="_blank"><img src="http://img.youtube.com/vi/XOJf-S408dc/0.jpg" 
+alt="Local Hop Demo Video" width="240" height="180" border="10" /></a>
 
 ## Who we are
 * [Michelle Perz](https://github.com/mnperz)
