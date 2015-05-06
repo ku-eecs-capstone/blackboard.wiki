@@ -37,3 +37,15 @@ Create an Alpha Prototype that contains the following features:
 
 
 
+## Final Video Report
+Our final product, at least for this class, is a sandbox environment for creating simple programs. The project still needs a lot of work and polish to be publishable and even more so to be able to hand it to a child trying to learn programming for the first time.
+
+What we can say is that the underlying graphics engine is fleshed out and robust enough to be extended into a fully functioning educational tool and/or game. Much will need to be done to accomplish this and we hope to continue working on this application into the future.
+
+For a look at the current state of the project and what it can currently do, please watch our demonstration video here:
+
+[Codename: Slate Demo](https://www.youtube.com/watch?v=xpOOnhmEKU4)
+
+And please feel free to try the app yourself or even build upon it at our github repository:
+
+[Codename: Slate Source](https://github.com/PhilipRead/Codename-Slate)
