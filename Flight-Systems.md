@@ -1,6 +1,6 @@
 Improving Flight Systems with Haskell Programming
 
-This project for Senior Design Capstone has been an opportunity to 
+This project for Senior Design Capstone has been an opportunity to   
 1. Break down a complex system and transform it into a different implementation.   
 2. To develop presentation and verbalization skills that are appropriate for different levels of audience and to achieve different goals with the presentation product.   
 3. To improve our use of code repositories and social media for sharing and project coordination.   
