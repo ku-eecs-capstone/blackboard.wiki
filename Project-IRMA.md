@@ -24,7 +24,7 @@ Of course, the length and detail of the demonstration will largely depend upon h
 
 ## Links 
 
-* Web Application - http://54.69.205.117/
+* Web Application w/ video - http://www.cookingwithirma.com/
 * Web Application Repo - https://github.com/GLT013/RecipeWebsite
 * Mobile Application Repo - https://github.com/atomdrake/IRMA_Mobile
 
