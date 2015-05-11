@@ -8,6 +8,7 @@
 ## Wednesday Lab Groups:  
 * [busbus](https://github.com/ku-eecs-capstone/blackboard/wiki/busbus) - [midterm BLOG](https://spaceboats.github.io/2015/04/03/midterm-blog/)  
 * [Flight Systems](https://github.com/ku-eecs-capstone/blackboard/wiki/Flight-Systems)  
+[final BLOG](http://aircraftkalmanfilter.blogspot.com/)
 * [INTENT-R](https://github.com/ku-eecs-capstone/blackboard/wiki/INTENT_R) - [midterm BLOG](http://ku-capstone.blogspot.com/2015/04/intent-r.html)  
 * [Project IRMA](https://github.com/ku-eecs-capstone/blackboard/wiki/Project-IRMA) - [midterm BLOG](http://ku-eecs582-irma.blogspot.com/)  
 * [Speechbot](https://github.com/ku-eecs-capstone/blackboard/wiki/SpeechBot) - [midterm BLOG](https://docs.google.com/document/d/1AHPJUDplYWmb6m6ml4BlUwx6axzDqr7m4T6DLi2HDtU/edit?usp=sharing)  
