@@ -44,7 +44,7 @@ Tempo has a step counter feature that lets a user view the number of steps they 
 The Tempo application connects to our server in order to make requests for songs and playlists. The server itself makes requests to the Unofficial Google Music API to get the user's songs, playlists, and stream URLs for the songs. Then all the songs are run through the Echo Nest API to get information, in order to make our selections more accurate. The server uses that information in order to create clusters of similar songs. The songs presented to the user at the start of their workout are from five of the clusters and each subsequent song will be from the same cluster.
 
 ### How it looks
-![Choose first song](https://lh5.googleusercontent.com/JUfFtmvTl5sIgD88kEIgxYMZ5ZtaUyw02uWQDy2aN-uzf5YkRd19f2GA8Ilfqf4iUQeQUi4Ve-PXWdI=w1896-h956) 
-![Now playing](https://lh3.googleusercontent.com/_pRqLV-flQ4PbId_XWVLP_wr1ufi4HUHstpyHtWmSwCeptG068rJfhWH8xVtUJ6H0xJxnfXEKE7fbnY=w1896-h956)
-![Home](https://lh5.googleusercontent.com/NglBejFXqkjbDS0m0lNC7WZRIn1YLgpxHiixc4wClUVL_wk6l8BdhKDQumzNU8HZYTIrgFipbJ9aEpE=w1896-h956)
-![Playlists](https://lh5.googleusercontent.com/pqEocB6g06LlXPU2ukxzjkDl6tILkMsznTwLViDlMfDCjS4npHt7mx-G9qvncemRzgNgBIwrjBZSGEE=w1896-h956)
+![Choose first song](http://i.imgur.com/sui3IBe.jpg) 
+![Now playing](http://i.imgur.com/KKVFoZx.jpg)
+![Home](http://i.imgur.com/ImljxcO.jpg)
+![Playlists](http://i.imgur.com/TwdrMhg.jpg)
