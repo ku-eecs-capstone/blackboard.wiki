@@ -10,5 +10,5 @@
 * [Flight Systems](https://github.com/ku-eecs-capstone/blackboard/wiki/Flight-Systems) midterm BLOG [final BLOG](http://aircraftkalmanfilter.blogspot.com/)
 * [INTENT-R](https://github.com/ku-eecs-capstone/blackboard/wiki/INTENT_R) - [midterm BLOG](http://ku-capstone.blogspot.com/2015/04/intent-r.html)  
 * [Project IRMA](https://github.com/ku-eecs-capstone/blackboard/wiki/Project-IRMA) - [midterm BLOG](http://ku-eecs582-irma.blogspot.com/)  
-* [Speechbot](https://github.com/ku-eecs-capstone/blackboard/wiki/SpeechBot) - [midterm BLOG](https://docs.google.com/document/d/1AHPJUDplYWmb6m6ml4BlUwx6axzDqr7m4T6DLi2HDtU/edit?usp=sharing)  
+* [Speechbot](https://github.com/ku-eecs-capstone/blackboard/wiki/SpeechBot) - [midterm BLOG](https://docs.google.com/document/d/1AHPJUDplYWmb6m6ml4BlUwx6axzDqr7m4T6DLi2HDtU/edit?usp=sharing) - [final BLOG] (https://docs.google.com/document/d/1pv2E3XL5f0zc50M1mohfagO_Yx28C_Jdel6X00HQJaY/edit?usp=sharing) 
 * [LocalHop](https://github.com/ku-eecs-capstone/blackboard/wiki/Local-Hop) - [midterm BLOG](http://localhop.github.io)  
